@@ -7,5 +7,5 @@
   3. Aviator (Spribe)
   4. Gates of Olympus (Pragmatic)
   5. Fortune Tiger (PG Soft)
-- **Status:** Added root build.gradle/settings.gradle & removed broken setup-android step; Building APK
-- **Next Step:** Wait 2 mins, Download My-Casino-Launcher-APK from GitHub Actions & Install
+- **Status:** Fixed AndroidManifest.xml via Base64; Final APK Build Running
+- **Next Step:** Download My-Casino-Launcher-APK from GitHub Actions & Install
