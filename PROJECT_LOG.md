@@ -6,5 +6,5 @@
   3. Aviator (Spribe)
   4. Gates of Olympus (Pragmatic)
   5. Fortune Tiger (PG Soft)
-- **Status:** Full Android Project & GitHub Actions APK Builder Pushed to GitHub
-- **Next Step:** Check GitHub Actions build status & Download/Install APK on Android
+- **Status:** Fixed Directory Structure, Created GitHub Repo & Triggered APK Build
+- **Next Step:** Download & Install My-Casino-Launcher-APK from GitHub Actions

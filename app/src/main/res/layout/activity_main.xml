@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <LinearLayout
+        android:id="@+id/menuLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Casino Launcher"
+            android:textColor="#FFD700"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="30dp"/>
+
+        <Button android:id="@+id/btnGame1" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnGame2" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnGame3" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnGame4" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginBottom="12dp"/>
+        <Button android:id="@+id/btnGame5" android:layout_width="match_parent" android:layout_height="60dp"/>
+    </LinearLayout>
+
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"/>
+</LinearLayout>
